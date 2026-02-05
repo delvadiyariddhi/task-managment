@@ -1,0 +1,31 @@
+{
+    "tasks":[
+        {
+            "id":"1",
+            "title":"welcome Task",
+            "description":"this is your taask served from json-server",
+            "dueDate":"2025-09-31",
+            "completed":"false",
+            "priority":"medium"
+
+        },
+                {
+            "id":"1",
+            "title":"welcome Task",
+            "description":"this is your taask served from json-server",
+            "dueDate":"2025-09-31",
+            "completed":"false",
+            "priority":"High"
+
+        },
+           {
+            "id":"1",
+            "title":"welcome Task",
+            "description":"this is your taask served from json-server",
+            "dueDate":"2025-09-31",
+            "completed":"false",
+            "priority":"High"
+
+        }
+    ]
+}
